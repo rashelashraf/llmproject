@@ -171,6 +171,7 @@ NODE_ENV=development
 ```bash
 # If using local MongoDB:
 mongod
+# this is mongodb
 
 # Or if using brew (macOS):
 brew services start mongodb-community
